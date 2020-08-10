@@ -1,1 +1,1 @@
-Welcome to the test-pages wiki!
+![](https://github.com/henryhu712/test-pages/blob/master/doc/guide.jpeg)
